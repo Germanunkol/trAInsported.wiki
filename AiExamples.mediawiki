@@ -1,0 +1,4 @@
+List of example AIs
+======
+
+* [[TestAI]] by @Germanunkol (Simple AI, no pathfinding, but implements all basic functions.)
