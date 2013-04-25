@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Welcome to the trAInsported Wiki!
 =====
 
