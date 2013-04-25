@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Welcome to the trAInsported Wiki!
 =====
 
@@ -28,3 +29,6 @@ As of Version 2 of the game, you can create your own maps. The best way to learn
 * [[Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] and how to make maps.
 
 Once you've finished a map, make sure to [[share it | http://trainsportedgame.no-ip.org/maps.php]] with other users!
+=======
+Welcome to the trAInsported wiki!
+>>>>>>> a8bd118a391118935db3677805de6325f71ce875
