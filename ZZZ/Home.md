@@ -28,5 +28,3 @@ As of Version 2 of the game, you can create your own maps. The best way to learn
 * [[Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] and how to make maps.
 
 Once you've finished a map, make sure to [[share it | http://trainsportedgame.no-ip.org/maps.php]] with other users!
-
-test edit
