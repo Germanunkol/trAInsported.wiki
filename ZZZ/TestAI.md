@@ -122,7 +122,7 @@ function ai.blocked(train, possibleDirections, lastDirection)
 end
 
 function ai.foundPassengers(train, passengers)
-	if train.passenger and train.passenger:find("VIP") then return nil end
+	if train.passenger and train.passenger.name:find("VIP") then return nil end
 	
 	for k, p in pairs(passengers) do
 		print(p)
