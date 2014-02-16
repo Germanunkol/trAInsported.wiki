@@ -24,7 +24,8 @@ Writing your own AI
 
 Creating your own maps
 ---------
-As of Version 2 of the game, you can create your own maps. The best way to learn how to create maps is to take a look at the [[maps created by other users | http://trainsportedgame.no-ip.org/maps.php]].
+As of Version 2 of the game, you can create your own maps.  
+The best way to learn how to create maps is to take a look at the [[maps created by other users | UserCreatedMaps]].
 * [[Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] and how to make maps.
 
 Once you've finished a map, make sure to [[share it | http://trainsportedgame.no-ip.org/maps.php]] with other users!
