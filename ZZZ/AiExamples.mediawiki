@@ -3,3 +3,4 @@ List of example AIs
 
 * [[TestAI]] by @Germanunkol (Simple AI, no pathfinding, but implements all basic functions.)
 * [[SmallTown1AI]] by @hajo4 (Simple AI, for challenge-map SmallTown1.)
+* [[SmallTown12AI]] by @hajo4 (Simple AI, for both challenge-maps SmallTown1 + SmallTown2)
