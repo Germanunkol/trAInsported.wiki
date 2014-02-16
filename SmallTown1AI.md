@@ -1,6 +1,7 @@
 Simple AI for challenge-map SmallTown1.
-C<
->-- SmallTown1_AI-1.lua
+
+```lua
+-- SmallTown1_AI-1.lua
 -- AI for trAInsported, challenge-map "SmallTown1".
 
 dgb=0
@@ -46,3 +47,4 @@ function ai.chooseDirection(train,dirs)
 end
 
 --.
+```
