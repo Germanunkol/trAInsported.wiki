@@ -6,4 +6,4 @@ List of example AIs
 * [[SmallTown12AI]] by @hajo4 (Simple AI, for both challenge-maps "SmallTown1" and "SmallTown2")
 
 * [[SmallTown3AI]] by @hajo4 (Simple AI for the challenge-map "SmallTown3".
-* [[TheMazeAI]] by @hajo4 (Simple AI for the challenge-map "TheMaze".)
+* [[MazeRunnerAI]] by @hajo4 (Simple AI for the challenge-map "TheMaze". No pathfinding, just "follow the wall".)
