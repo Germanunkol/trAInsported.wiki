@@ -1,0 +1,5 @@
+Challenge-map TheMaze
+
+```lua
+--.
+```
