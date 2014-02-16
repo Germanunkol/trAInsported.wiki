@@ -9,6 +9,7 @@ so here we go:
 * [[SmallTown2]]
 * [[SmallTown3]]
 * [[TheMaze]]
-You can als find these maps inside the file `trAInsported4.love` in the directory "Challenges".
+
+You can also find these maps inside the file `trAInsported4.love` in the directory "Challenges".
 
 * [[SmallTown4]]
