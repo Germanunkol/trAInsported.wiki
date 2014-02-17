@@ -160,17 +160,17 @@ local destX,destY, r,d, x,y, x1,y1, x2,y2
 		for i = 1, passengersRemaining do
 			r = 9
 			while r>0 do
-				x = math.random(destX-1,destX+1)  -- area around store
-				y = math.random(destY-1,destY+1)
 				--x = math.random(maxX)
 				--y = math.random(maxY)
+				x = math.random(destX-1,destX+1)  -- area around store
+				y = math.random(destY-1,destY+1)
 				r = nearbyRail( x,y )
 				print( "# nearbyRail:", x,y, r )
 			end
 			x2,y2 = x,y
 
 			d,r = 0,9
-			while (d<1.5) and (r>0) do	-- ensure both spots are on rails,
+			while (d<1.5) or (r>0) do	-- ensure both spots are on rails,
 							-- and some minimum travel-distance apart
 				x = math.random(maxX)
 				y = math.random(maxY)
@@ -186,7 +186,7 @@ local destX,destY, r,d, x,y, x1,y1, x2,y2
 
 	end
 
-    --challenges.setStatus("Map by "..mapAuthor.."\n" ..
+      --challenges.setStatus("Map by "..mapAuthor.."\n" ..
 	challenges.setStatus("Map "..ch.name.." by "..mapAuthor.."\n" ..
 		math.floor(maxTime-time) .. " seconds remaining.\n" ..
 		passengersRemaining .." passengers remaining.")
@@ -204,7 +204,7 @@ function ch.passengerDroppedOff(tr, p)
 	if tr.tileX == p.destX and tr.tileY == p.destY then		
 		passengersRemaining = passengersRemaining - 1
 	end
-	challenges.removeMessage()	-- remove msgbox after first passenger delivered
+	challenges.removeMessage()	-- remove msgbox after first passenger is delivered
 end
 
 return ch
