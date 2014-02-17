@@ -8,9 +8,10 @@ Challenge-map SmallTown5
 
 --[[
 History:
-Original   From: ExampleChallenge.lua / Smalltown4.lua
-2014-02-15 first version
-2014-02-16 fixed map
+Original from: ExampleChallenge.lua, SmallTown4.lua
+2014-02-15	first version
+2014-02-16	fixed map
+2014-02-17 	fixed psx-gen: minimum travel-distance
 
 For Documentation see:
 * http://trainsportedgame.no-ip.org/maps.php
@@ -138,6 +139,11 @@ function ch.start()
 	challenges.setMessage(startupMessage)
 end
 
+function manhattanDist(x1, y1, x2, y2)
+    return math.abs(x1-x2) + math.abs(y1-y2)
+end
+
+
 function ch.update(time)
 	if time > 3 and not passengersCreated then
 		-- passenger.new( x, y, destX, destY )
@@ -154,11 +160,11 @@ function ch.update(time)
 			x1 = math.random(maxX)
 			y1 = math.random(maxY)
 
-			x2 = math.random(destX-1,destX+1)
-			y2 = math.random(destY-1,destY+1)
-			while x1 == x2 and y1 == y2 do
-				x1 = math.random(maxX)
-				y1 = math.random(maxY)
+			d,x2,y2 = 0,x1,y1
+			while d<1.5 do	-- ensure some minimum travel-distance
+				x2 = math.random(maxX)
+				y2 = math.random(maxY)
+				d=manhattanDist(x1, y1, x2, y2)
 			end
 			passenger.new( x1,y1, x2,y2 )
 		end
