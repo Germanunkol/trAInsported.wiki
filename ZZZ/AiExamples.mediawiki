@@ -7,3 +7,4 @@ List of example AIs
 
 * [[SmallTown3AI]] by @hajo4 (Simple AI for the challenge-map "SmallTown3".
 * [[MazeRunnerAI]] by @hajo4 (Simple AI for the challenge-map "TheMaze". No pathfinding, just "follow the wall".)
+* [[MazeRunnerAI_002]] MazeRunner v0.02 - Some changes to enable it to run on other maps.
