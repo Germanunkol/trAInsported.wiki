@@ -13,3 +13,4 @@ so here we go:
 You can also find these maps inside the file `trAInsported4.love` in the directory "Challenges".
 
 * [[SmallTown4]] - Map 10x7 (different layout), move all passengers to the store.
+* [[SmallTown5]] - Map 11x11: Town in center, ring of rails outside.  (Distance-measuring challenge :)
