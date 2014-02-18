@@ -18,7 +18,7 @@ Game Rules
 
 Writing your own AI
 ---------
-* [[All available functions | AISandbox]]
+* [[All available functions | AISandbox]] The AIs run in a 'sandbox' that allows only a selection of 'safe' commands to be executed.
 * [[Documentation | AiDocumentation]] of the AI programming interface
 * [[Code snippets | UsefulCode]] that might come in handy when programming your AI
 * [[Example AIs | AiExamples]]
