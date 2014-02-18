@@ -3,7 +3,7 @@ Game Modes
 
 Map Types
 -----
-* Suburban: Standard map
+* Rural: Standard map
 * Urban: City map, twice as many passengers are spawned
 
 Times
@@ -14,8 +14,9 @@ Times
 Modes
 -----
 * Time*: Game will end after a set amount of time - time depends on map size.
-* Passengers: Game will end after a certain amount of passengers have been transported. This means there is less passengers towards the end.
-*As of now, the dedicated online server only uses this mode.
+* Passengers: Game will end after a certain amount of passengers have been transported. This means there are less passengers towards the end.
+
+(*) As of now, the dedicated online server only uses this mode.
 
 See also
 ----
