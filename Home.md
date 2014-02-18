@@ -5,6 +5,7 @@ This wiki will show useful tips and tricks on writing your own AI for the game.
 
 General
 ---------
+* [[About | About]] - general overview
 * [[How to install and run | InstallingInstructions]]
 * [[How to use the tutorials | TutorialInstructions]]
 * [[Removing the game from your PC | Uninstalling]]
