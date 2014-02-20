@@ -1,20 +1,22 @@
 The tutorial just gave an overview how to operate.
 
 Now it is time to actually do and practise writing some AIs.  
-That is the point of the "challenges":
-* SmallTown1
-* SmallTown2
-* SmallTown3
-* TheMaze
-* SmallTown4
-* SmallTown5
-etc.
-These are "single-player levels", i.e. maps for only one AI.
+That is the point of the "challenges".
+They are meant as advance tutorials:
+* SmallTown1 - basic passenger transporting
+* SmallTown2 - same, with more rails to waste time on.
+* SmallTown3 - Two towns with one train each. Trains must stay in their area.
+* TheMaze - big random maze. find the passenger, and then the exit
+* SmallTown4 - basic passenger transporting on a new map 
+* SmallTown5 - Town in center, rails outside. (Watch how you measure distances :)
+
+These are "single-player levels", i.e. maps for only one AI.  
 The AI is up only against the problem, and the timelimit.
+
+Also, you can make more such maps, and contribute them.
 
 The next step are maps with several AIs, to "compete"
 for the passengers.
 
-If you finally wrote an AI that works well enough,
-you can upload it, so that it can run in the matches
-on the server.
+If you finally wrote an AI that works well enough, you can upload it,  
+so that it can run in the matches on the server.
