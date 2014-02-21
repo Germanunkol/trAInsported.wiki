@@ -9,7 +9,9 @@ This mechanism means that it may be intelligent to spawn your trains near hotspo
 If you decide to give destinations more priority if they are near a hotspot, try to do most of these calculations in ai.init() - because ai.init is allowed to run for a much longer time than other functions.
 
 For those interested in just how much a hotspot influences a rail, here is how the calculation is done internally:
+* A tile that is not a rail cannot be the source or destination of a passenger.  On the screen, it may look like the passengers are standing next to the rail, but they are still on the same tile.
 * The game goes through all the tiles in the map. If the tile is a house, then all surrounding tiles are checked for rails, and these rails are added into a list of rails.
+* A rail without a house nearby ...
 * Since this is done for all houses, if a rail is next to two or three houses, then it is added to the rail list two or three times.
 * When a tile is a hotspot instead of a house, then instead of adding the rail just once, it is added to the list 25 times.
 * This means that when a rail is, for example, next to one house and two hotspots, it is added to the list 1+25+25 = 51 times.
