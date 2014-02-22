@@ -1,27 +1,26 @@
 List of [[LuaCode|example]] AIs
-======
 
-Simple AIs with random movement:
+===Simple AIs with random movement:===
 * [[TestAI]] by @Germanunkol - Simple AI, no pathfinding, but implements all basic functions. Uses random movement.
 * [[brAIndead]] by @maxxst - Simple AI, just random movement (plus passenger pickup/drop). 
 * [[brAInless]] by @maxxst - Simple AI, random movement. With passenger, tries to go in the direction of his destination.
 Obviously, you cannot count on random movement to get you anywhere on maps with a timelimit.
 
-Simple AIs with hard-coded routing ("traffic-controllers") :
+===Simple AIs with hard-coded routing ("traffic-controllers"):===
 * [[SmallTown1AI]] by @hajo4 - Simple AI, for challenge-map "SmallTown1". No pathfinding - the routing is hard-coded for this map.
 * [[SmallTown12AI]] by @hajo4 - Simple AI, for both challenge-maps "SmallTown1" and "SmallTown2".  As above, with more hard-coded routing.
-* [[SmallTown3AI]] by @hajo4 - Simple AI for the challenge-map "SmallTown3". Hard-coded routing, with special logic to keep each train in his area.  
-The pathfinding has been done by the programmer, and is taylored to a certain map.
+* [[SmallTown3AI]] by @hajo4 - Simple AI for the challenge-map "SmallTown3". Hard-coded routing, with special logic to keep each train in its area.  
+The pathfinding has been done by the programmer, and is taylored to a certain map.  
+The advantage: special cases (e.g. SmallTown3) can be handled.  
 The main disadvantage is the work required. 
 Also, this will not work with randomly generated maps.
 
-AIs with simple pathfinding:
-* [[MazeRunnerAI]] by @hajo4 - Simple AI for the challenge-map "TheMaze". No 'real' pathfinding, just "follow the wall". This is a simple, classic maze-algorithm that doesn't need to store data about the map,
-so it works for maps of any size. But it can fail to find the exit if there are loops in the maze.
+===AIs with simple pathfinding:===
+* [[MazeRunnerAI]] by @hajo4 - Simple AI for the challenge-map "TheMaze". No 'real' pathfinding, just "follow the wall".  This is a simple, classic maze-algorithm that doesn't need to store data about the map, so it works for maps of any size. But it can fail to find the exit if there are loops in the maze. It is also slow, because it visits all the deadends.
 * [[MazeRunnerAI_002]] MazeRunner v0.02 - Some changes to enable it to run on other maps.
 
-AIs with "real" pathfinding:
+===AIs with "real" pathfinding:===
 * [[taxiDriverAI]] by @maxxst - Without passenger, move at random.  With passenger, find path to his destination.
 
-For "real pathfinding", the map needs to be analysed.
+For "real pathfinding", the map needs to be analysed.  
 There are several wellknown [algorithms](http://en.wikipedia.org/wiki/Maze_solving_algorithm) for solving mazes.
