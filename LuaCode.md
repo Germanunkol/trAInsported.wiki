@@ -1,7 +1,8 @@
-Template for lua-code  
+Template for lua-code: 
 
-Challenge-map SmallTownX
+Challenge-map SmallTownX / AI for xxx
 
 ```lua
+--AI by me
 xxx
 ```
