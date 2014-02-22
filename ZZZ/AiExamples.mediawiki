@@ -1,18 +1,18 @@
 List of [[LuaCode|example]] AIs
 ======
 
-AIs with random movement:
+Simple AIs with random movement:
 * [[TestAI]] by @Germanunkol - Simple AI, no pathfinding, but implements all basic functions. Uses random movement.
 * [[brAIndead]] by @maxxst - Simple AI, just random movement (plus passenger pickup/drop). 
 * [[brAInless]] by @maxxst - Simple AI, random movement. With passenger, tries to go in the direction of his destination.
 
-AIs with hard-coded routing:
+Simple AIs with hard-coded routing:
 * [[SmallTown1AI]] by @hajo4 - Simple AI, for challenge-map "SmallTown1". No pathfinding - the routing is hard-coded for this map.
 * [[SmallTown12AI]] by @hajo4 - Simple AI, for both challenge-maps "SmallTown1" and "SmallTown2".  As above, with more hard-coded routing.
 * [[SmallTown3AI]] by @hajo4 - Simple AI for the challenge-map "SmallTown3". Hard-coded routing, with special logic to keep each train in his area.
-* [[MazeRunnerAI]] by @hajo4 - Simple AI for the challenge-map "TheMaze". No pathfinding, just "follow the wall". This can fail to find the exit if there are loops in the maze.
+* [[MazeRunnerAI]] by @hajo4 - Simple AI for the challenge-map "TheMaze". No pathfinding, just "follow the wall". This works for maps of any size, but can fail to find the exit if there are loops in the maze.
 * [[MazeRunnerAI_002]] MazeRunner v0.02 - Some changes to enable it to run on other maps.
 
-AIs with pathfinding:
+"Real" AIs with pathfinding:
 * [[taxiDriverAI]] by @maxxst - Without passenger, move at random.  With passenger, find path to his destination.
 
