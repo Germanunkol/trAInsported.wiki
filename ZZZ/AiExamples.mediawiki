@@ -20,7 +20,8 @@ Also, this will not work with randomly generated maps.
 * [[MazeRunnerAI_002]] MazeRunner v0.02 - Some changes to enable it to run on other maps.
 
 ===AIs with "real" pathfinding:===
-* [[taxiDriverAI]] by @maxxst - Without passenger, move at random.  With passenger, find path to his destination.  
+* [[taxiDriverAI]] by @maxxst - Without passenger, move at random.  With passenger, find path to his destination.
+* ...
 
 For "real pathfinding", the map needs to be analysed. 
 The rail-network on the map can be seen as a maze. 
