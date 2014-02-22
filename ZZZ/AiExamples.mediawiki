@@ -2,8 +2,8 @@ List of [[LuaCode|example]] AIs
 
 ===Simple AIs with random movement:===
 * [[TestAI]] by @Germanunkol - Simple AI, no pathfinding, but implements all basic functions. Uses random movement.
-* [[brAIndead]] by @maxxst - Simple AI, just random movement (plus passenger pickup/drop). 
-* [[brAInless]] by @maxxst - Simple AI, random movement. With passenger, tries to go in the direction of his destination.
+* [[brAIndead]] by @maxxst - Simple AI, just random movement (plus passenger pickup/drop).  (Note: there is another, completely different AI "brAIndead" by Cooper)
+* [[brAInless]] by @maxxst - Simple AI, random movement. With passenger, tries to go in the direction of his destination. 
 Obviously, you cannot count on random movement to get you anywhere on maps with a timelimit.
 
 ===Simple AIs with hard-coded routing ("traffic-controllers"):===
