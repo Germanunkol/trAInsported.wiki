@@ -9,6 +9,7 @@ they are meant as advanced tutorials:
 * TheMaze - Big random maze. Find the passenger, and then the exit
 * SmallTown4 - Basic passenger transporting on a new map 
 * SmallTown5 - Town in center, rails outside. (Manage a 2nd train, watch how you measure distances, learn how to use deadends :)
+* TinyTown1 - Small map 5x3 for testing AIs.
 
 These are "single-player levels", i.e. maps for only one AI.  
 The AI is up only against the problem, and the timelimit.  
