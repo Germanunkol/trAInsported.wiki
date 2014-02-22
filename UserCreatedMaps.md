@@ -15,7 +15,7 @@ You can also find these maps inside the file `trAInsported4.love` in the directo
 
 * [[SmallTown4]] - Map 10x7 (different layout), move all passengers to the store.
 * [[SmallTown5]] - Map 11x11: Town in center, ring of rails outside.  (Distance-measuring challenge :)
-* [[TinyTown1]] - Map 5x5: Really small map, to minimize rendering time when testing AIs.
+* [[TinyTown1]] - Map 5x3: Really small map, to minimize rendering time when testing AIs.  This map has 1 house, 1 hotspot, 1 loop, 2 deadends.  6 passengers are created, to allow 2 trains to operate.  The map can be done in less than 60s.
 
 * [[EvilTown1]] - Map with evil layout, that will catch simple AIs. (Collection of borderline testcases)
 
