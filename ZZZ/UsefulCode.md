@@ -1,8 +1,5 @@
-Useful Code snippets
-=====
 
-Print any table
-===
+###Print any table###
 
 This function will print any table and its subtables (works recursively) in a nicely formatted way. To print the map in ai.init, there's another code snippet further down.
 
@@ -27,8 +24,8 @@ function printTable(table, lvl)
 end
 ```
 
-Randomly move
-===
+###Randomly move###
+
 This snippet allows you to move randomly in any direction possible (of course, that falls in the "dumb" category of AIs, if all you're doing is moving randomly -- substitute541).
 ```lua
 function chooseRandom(possibleDirections)
@@ -50,8 +47,8 @@ function chooseRandom(possibleDirections)
 end
 ```
 
-Print the map
-===
+###Print the map###
+
 This will print the map to the in-game console. This is very handy when trying to debug your code.
 ```lua
 function printMap(map)
