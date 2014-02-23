@@ -4,7 +4,7 @@ Useful Code snippets
 Print any table
 ===
 
-This function will print any table and its subtables (works recursively) in a nicely, nested output. To print the map in ai.init, there's another code snippet further down.
+This function will print any table and its subtables (works recursively) in a nicely formatted, nested output. To print the map in ai.init, there's another code snippet further down.
 
 ```lua
 function printTable(table, lvl)
