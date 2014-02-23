@@ -17,7 +17,9 @@ $XDG_DATA_HOME/love/trAInsported or ~/.local/share/love/trAInsported
 ```
 
 There are multiple sub-directories in this folder:
+
 **AI**: All of your Artificial Intelligence scripts should go in here. The game will look for AIs only in this folder.
+
 **Maps**: This is where you should put all the [downloaded challenge maps](http://trainsportedgame.no-ip.org/maps.php). The game will load all these files when you click on "Challenges" in the main menu.
 
 Screenshots of the game (hard-coded to F5) will also be in this directory.
