@@ -27,3 +27,5 @@ For "real pathfinding", the map needs to be analysed.
 The rail-network on the map can be seen as a maze. 
 
 There are several wellknown [[algorithms|http://en.wikipedia.org/wiki/Maze_solving_algorithm]] for solving mazes.
+See also our [[PathfindingInfo|reference about Pathfinding]].
+
