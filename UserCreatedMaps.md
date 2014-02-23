@@ -1,6 +1,6 @@
 Here are some maps made by the game's creator and users.
-See the full [[Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] to find out how to make your own maps and challenges. To get started, it may be good to download some of the following maps and look through the code.
-Once you have made your own map and it's working, make sure to [[upload and share it | http://trainsportedgame.no-ip.org/maps.php]]!
+Want to add your own, custom maps? To get started, it may be good to download some of the following maps and look through the code.
+Then, check out the full [[Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] to find out how to make your own maps and challenges. Once you have made your own map and it's working, make sure to [[upload and share it | http://trainsportedgame.no-ip.org/maps.php]]!
 
 ### Official maps:
 You can also find these maps inside the file `trAInsported4.love` in the directory "Challenges".
