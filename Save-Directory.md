@@ -1,9 +1,19 @@
 Depending on your operating system, all of the game's saved files are in one of the following:
+### Windows XP: ###
 ```
-    Windows XP: C:\Documents and Settings\user\Application Data\LOVE\trAInsported or %appdata%\LOVE\trAInsported
-    Windows Vista and 7: C:\Users\user\AppData\Roaming\LOVE\trAInsported or %appdata%\LOVE\trAInsported
-    **Linux:** $XDG_DATA_HOME/love/trAInsported or ~/.local/share/love/trAInsported
-    Mac: /Users/user/Library/Application Support/LOVE/trAInsported
+C:\Documents and Settings\user\Application Data\LOVE\trAInsported or %appdata%\LOVE\trAInsported
+```
+### Windows Vista and 7: ###
+```
+C:\Users\user\AppData\Roaming\LOVE\trAInsported or %appdata%\LOVE\trAInsported
+```
+### Linux: ###
+```
+$XDG_DATA_HOME/love/trAInsported or ~/.local/share/love/trAInsported
+```
+### Mac: ###
+```
+/Users/user/Library/Application Support/LOVE/trAInsported
 ```
 
 There are multiple sub-directories in this folder:
