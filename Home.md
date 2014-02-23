@@ -10,7 +10,7 @@ General
 * [[How to use the tutorials | TutorialInstructions]]
 * [[Playing the game | PlayingTheGame]] - What to do after completing the tutorials
 * [[Removing the game from your PC | Uninstalling]]
-* [[Game save directory | SaveDirectory]]
+* [[Game save directory | Save Directory]]
 
 
 Game Rules
