@@ -1,6 +1,3 @@
-Hot Spots
-=======
-
 Hot spots are special buildings/tiles on the map. They are usually represented by schools, stores, hospitals etc. On the map that is passed to the player's AI in ai.init(), each tile that is a hotspot is represented by an "S".
 If a rail is next to a hotspot, then passengers are much more likely to spawn there and also they are much more likely to have this rail as a destination.
 
