@@ -16,16 +16,16 @@ The main disadvantage is the work required.
 Also, this will not work with randomly generated maps.
 
 ===AIs with simple pathfinding:===
-* [[MazeRunnerAI]] by @hajo4 - Simple AI for the challenge-map "TheMaze". No 'real' pathfinding, just "follow the wall".  This is a simple, classic maze-algorithm that doesn't need to store data about the map, so it works for maps of any size. But it can fail to find the exit if there are loops in the maze. It is also slow, because it visits all the deadends.
+* [[MazeRunnerAI]] by @hajo4 - Simple AI for the challenge-map "TheMaze". No 'real' pathfinding, just "follow the wall".  This is a simple, classic maze-algorithm that doesn't need to store data about the map (and also doesn't need time to process this data), so it works for maps of any size. But it can fail to find the exit if there are loops in the maze. It is also slow, because it visits all the deadends.
 * [[MazeRunnerAI_002]] MazeRunner v0.02 - Some changes to enable it to run on other maps.
 
 ===AIs with "real" pathfinding:===
-* [[taxiDriverAI]] by @maxxst - Without passenger, move at random.  With passenger, find path to his destination.
+* [[taxiDriverAI]] by @maxxst - Without passenger, move at random.  With passenger, find path to his destination.  This AI has a library with several pathfinding algorithms.
 * ...
 
 For "real pathfinding", the map needs to be analysed. 
 The rail-network on the map can be seen as a maze. 
 
-There are several wellknown [[algorithms|http://en.wikipedia.org/wiki/Maze_solving_algorithm]] for solving mazes.
+There are several wellknown [[algorithms|http://en.wikipedia.org/wiki/Maze_solving_algorithm]] for solving mazes and pathfinding.
 See also our [[PathfindingInfo|reference about Pathfinding]].
 
