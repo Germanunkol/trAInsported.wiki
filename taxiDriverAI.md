@@ -18,7 +18,7 @@ local dbg=0
 -- the shortest path to its destination.
 --
 
--- TODO: ai.enoughMoney(), ai.blocked()
+-- TODO: ai.passengerBoarded(), ai.enoughMoney(), ai.blocked()
 -- TODO: use getNumberOfLines() to check cpu-quota on bigger maps
 --  Note: on "Compete"-maps as small as 12x10, we get errors "Taking too long"
 -- TODO: Do some of the obvious improvements :-)
@@ -164,7 +164,7 @@ function map2railMap(map)
             end
         end
     end
-    railMap.width = map.width
+    railMap.width  = map.width
     railMap.height = map.height
     return railMap
 end
@@ -521,6 +521,7 @@ end
 
 ------------------------------  ASTAR ------------------------------
 -- See: http://en.wikipedia.org/wiki/A_star
+
 local ipairs = ipairs
 local huge = math.huge
 
