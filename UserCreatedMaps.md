@@ -10,12 +10,18 @@ You can also find these maps inside the file `trAInsported4.love` in the directo
 * [[SmallTown3]] - Map 10x7, two small, connected towns with 1 train each. Trains must stay in their town of origin. Introduces mapEvent().
 * [[TheMaze]] - Big random map 35x25, different each time. Train must bring 1 passenger to the exit.
 
+
 ### User made maps
 (This is just a selection, find them all on the [[map-download-page | http://trainsportedgame.no-ip.org/maps.php]].)
 
+* [[TinyTown1]] - Map 4x3: Really small map, to minimize rendering time when testing AIs.  This map has 1 house, 1 hotspot, 1 loop, 2 deadends.  6 passengers are created, to allow 2 trains to operate.  The map can be done in less than 60s.
+* [[TinyTown2]] - Map 4x4: small map for quick tests.
+
 * [[SmallTown4]] - Map 10x7 (different layout), move all passengers to the store.
 * [[SmallTown5]] - Map 11x11: Town in center, ring of rails outside.  (Distance-measuring challenge :)
-* [[TinyTown1]] - Map 4x3: Really small map, to minimize rendering time when testing AIs.  This map has 1 house, 1 hotspot, 1 loop, 2 deadends.  6 passengers are created, to allow 2 trains to operate.  The map can be done in less than 60s.
+* [[SmallTown6]] - ..
+* [[SmallTown7]] - Map 7x7 
+* [[SmallTown8]] - Map 8x7
 
 * [[EvilTown1]] - Map with evil layout, that will catch simple AIs. (Collection of borderline testcases)
 
