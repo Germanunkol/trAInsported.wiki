@@ -6,7 +6,7 @@ Linux, Mac
 
 Getting the game to run should be very simple. You only need the free Löve2D Engine to run it.
 
-1. First of all, [[http://trainsportedgame.no-ip.org/download.php download the game]].
+1. First of all, [[download the game | http://trainsportedgame.no-ip.org/download.php]].
 2. Then, download the truly awesome [[Löve2D Engine | https://www.love2d.org]] and install it.  There are versions for Mac, Linux and even Windows.
 3. Install the Löve2D Engine.
 4. Double click the game .love file you've downloaded.
@@ -20,7 +20,7 @@ Windows
 3. Double click the .exe file.
 4. Rejoice!
 
-Instead of this, you can also install and play with the [["development" version | InstallingInstructions2 ]].
+Instead of this, you can also install and play with the [["development" version | InstallingInstructions2]].
 
 
 [[Continue with the tutorials | TutorialInstructions ]]
