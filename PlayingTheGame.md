@@ -6,8 +6,8 @@ they are meant as advanced tutorials:
 * SmallTown1 - Basic passenger transporting
 * SmallTown2 - Same, with more rails to waste time on.
 * SmallTown3 - Two towns with one train each. Trains must stay in their area.
-* TheMaze - Big random maze. Find the passenger, and then the exit
-* SmallTown4 - Basic passenger transporting on a new map 
+* TheMaze - Big random maze. Find the passenger, pick him up, and then go for the exit.
+* SmallTown4 - Basic passenger transporting on a new map.
 * SmallTown5 - Town in center, rails outside. (Manage a 2nd train, watch how you measure distances, learn how to use deadends :)
 * TinyTown1 - Small map 5x3 for testing AIs.
 
