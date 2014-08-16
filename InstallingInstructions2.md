@@ -8,18 +8,18 @@ where the developer(s) are working on new features,
 fixing bugs, and to make the game better, faster etc. 
 As of 2014-08, this is version 5, running with LOVE 0.9.
 
-To install and run:
+To install LOVE, the game and running it:
 * Download the [[Löve2D Engine | https://www.love2d.org]]. Select the 32- or 64-bit version of the Windows-installer, according to your system.
 * Install the Löve2D Engine: click the installer, and select some directory (e.g. C:\Programme\LOVE )
 
 * Download trAInsported:  On the main page, right sidebar [[download ZIP | http://trainsportedgame.no-ip.org/download.php]], This will get you a file **trAInsported-master.zip**
-* Extract the .zip file to a new directory (e.g.  D:\home\user\trAInsported )
-* Make a batch-file (e.g. start.bat), containing a line `C:\Programme\LOVE\love.exe  D:\Home\User\trAInsported`
-* Double click this .bat file.
+* Extract the .zip file to a new directory (e.g.  D:\home\USER\trAInsported, with USER as your username)
+* Make a batch-file (e.g. tr-start.bat), containing a line  `C:\Programme\LOVE\love.exe  D:\home\USER\trAInsported`
+* Double-click this .bat file.
 
-4. [[Continue with the tutorials | TutorialInstructions ]]
+* [[Continue with the tutorials | TutorialInstructions ]]
 
 New features are nice, but the downside is that the development version 
 might contain bugs, resulting in crashes etc.
 OTOH, developers need to hear about those bugs, so they can fix them.
-Reporting a bug (or a feature-request) is done by making a [[ New issue | https://github.com/Germanunkol/trainsported/issues]].
+Reporting a bug (or a feature-request) is done by making a [[ New issue | https://github.com/Germanunkol/trainsported/issues]] (top right, green button).
