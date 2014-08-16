@@ -15,9 +15,10 @@ Getting the game to run should be very simple. You only need the free Löve2D En
 Windows
 ====
 
-1. First of all, [[download the game | http://trainsportedgame.no-ip.org/download.php]]. There's a zipped .exe there.
+1. First of all, [[download the game | http://trainsportedgame.no-ip.org/download.php]]. There's a zipped .exe there.  This is the "stable" version, currently version 4 (2014-02).
 2. Extract the .zip file.
 3. Double click the .exe file.
 4. Rejoice!
+To get the latest "development" version, you need to get it from github.
 
 [[Continue with the tutorials | TutorialInstructions ]]
