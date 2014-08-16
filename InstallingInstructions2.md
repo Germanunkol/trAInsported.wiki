@@ -12,10 +12,10 @@ The most notable improvement of v5 over v4 is
 a big speedup in the rendering of maps.
 
 To install LOVE, the game and running it:
-* Download the [[Löve2D Engine | https://www.love2d.org]]. Select the 32- or 64-bit version of the Windows-installer, according to your system.  As of 2014-04, LOVE is at version 0.9.1.
-* Install the Löve2D Engine: click the installer, and select some directory (e.g. C:\Programme\LOVE )
+* Download the [[Löve2D Engine | https://www.love2d.org]].  Select the 32- or 64-bit version of the Windows-installer, according to your system.  As of 2014-04, LOVE is at version 0.9.1.
+* Install the Löve2D Engine: click the installer, and select some directory for its location (e.g. C:\Programme\LOVE).
 
-* Download trAInsported:  On the main page, right sidebar [[download ZIP | http://trainsportedgame.no-ip.org/download.php]], This will get you a file **trAInsported-master.zip**
+* Download trAInsported:  On its github-page, right sidebar [["download ZIP" | https://github.com/Germanunkol/trAInsported]]. This will get you a file **trAInsported-master.zip** with the current state of the development version, and you don't need a github-client to use it.
 * Extract the .zip file to a new directory (e.g.  D:\home\USER\trAInsported, with USER as your username)
 * Make a batch-file (e.g. tr-start.bat), containing a line  `C:\Programme\LOVE\love.exe  D:\home\USER\trAInsported`
 * Double-click this .bat file.
