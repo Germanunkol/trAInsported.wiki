@@ -20,6 +20,7 @@ Windows
 3. Double click the .exe file.
 4. Rejoice!
 
-To get the latest "development" version, you need to get it from github.
+Instead of this, you can also install and play with the [["development" version | InstallingInstructions2 ]].
+
 
 [[Continue with the tutorials | TutorialInstructions ]]
