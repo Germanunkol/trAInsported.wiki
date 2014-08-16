@@ -1,4 +1,4 @@
-Installing the development version
+Installing the development version (for Windows)
 ====
 There is a "stable" version of the game. 
 As of 2014-08, this is trAInsported version 4, running with LOVE 0.8.
@@ -8,10 +8,15 @@ where the developer(s) are working on new features,
 fixing bugs, and to make the game better, faster etc. 
 As of 2014-08, this is version 5, running with LOVE 0.9.
 
-To install and run 
-1. On the [[download-page | http://trainsportedgame.no-ip.org/download.php]], get the zipped .exe there.  This is the "stable" version, currently version 4 (2014-02).
-2. Extract the .zip file.
-3. Double click the .exe file.
+To install and run:
+* Download the [[Löve2D Engine | https://www.love2d.org]]. Select the 32- or 64-bit version of the Windows-installer, according to your system.
+* Install the Löve2D Engine: click the installer, and select some directory (e.g. C:\Programme\LOVE )
+
+* Download trAInsported:  On the main page, right sidebar [[download ZIP | http://trainsportedgame.no-ip.org/download.php]], This will get you a file **trAInsported-master.zip**
+* Extract the .zip file to a new directory (e.g.  D:\home\user\trAInsported )
+* Make a batch-file (e.g. start.bat), containing a line `C:\Programme\LOVE\love.exe  D:\Home\User\trAInsported`
+* Double click this .bat file.
+
 4. [[Continue with the tutorials | TutorialInstructions ]]
 
 New features are nice, but the downside is that the development version 
