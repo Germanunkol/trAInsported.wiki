@@ -29,5 +29,7 @@ The rail-network on the map can be seen as a maze.
 There are several wellknown [[algorithms|http://en.wikipedia.org/wiki/Maze_solving_algorithm]] for solving mazes and pathfinding.
 See also our [[PathfindingInfo|reference about Pathfinding]].
 
-But trAInsported presents a special complication: changing directions is only possible at the end of deadends, and at switches. And at switches, the train cannot go in the direction from where it approached.
+But trAInsported presents a special complication: changing directions is only possible at the end of deadends, and at switches. At switches, the train cannot go in the direction from where it approached.
+
+That means, to pick up or drop off a passenger anywhere in a deadend, the train has to drive the full length of that deadend, back and forth.
 
