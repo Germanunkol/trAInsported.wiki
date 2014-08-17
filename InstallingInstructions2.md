@@ -18,7 +18,7 @@ To install LOVE, the game and running it:
 * Download trAInsported:  On its github-page, right sidebar [["download ZIP" | https://github.com/Germanunkol/trAInsported]]. This will get you a file **trAInsported-master.zip** with the current state of the development version, and you don't need a github-client to use it.
 * Extract the .zip file to a new directory (e.g.  D:\home\USER\trAInsported, where USER is your username).
 
-* Now, there are several ways to start LOVE and run trAInsported (see https://www.love2d.org/wiki/Getting_Started).  Running from a console-window has the advantage that (error-)messages can be seen.  This is important for spotting bugs and reporting crashes.  To avoid the need to type long pathnames every time, we use a batch-file for the start-command:
+* Now, there are several ways to start LOVE and run a program such as trAInsported (see https://www.love2d.org/wiki/Getting_Started).  Running from a console-window has the advantage that (error-)messages can be seen.  This is important for spotting bugs and reporting crashes.  To avoid the need to type long pathnames every time, we use a batch-file for the start-command:
 * Make a batch-file (e.g. tr-start.bat), containing a line  `C:\Programme\LOVE\love.exe  D:\home\USER\trAInsported`
 * Double-click this .bat file.
 
