@@ -9,6 +9,12 @@ Rules
 * An AI has won the match if it has transported more passengers successfully than any other AI. It will get 3 points for this.
 * The next AI will get 2 points and the 3rd AI will get 1 point. The last AI does not get any points.
 
+The map can specify further rules:
+* Starting money for each AI. (Normal is 25 credits, for buying a single train)
+* Maximum number of trains allowed for each AI.
+* Setting of GameMode, number and rate of generating passengers and VIPs, etc.
+* Special rules, like triggering special events when a train enters a tile. (E.g. SmallTown3)
+
 See also
 ----
 [[Game Modes | GameModes]] that influence gameplay.
