@@ -29,6 +29,9 @@ Writing your own AI
 Creating your own maps
 ---------
 As of Version 2 of the game, you can create your own maps.  
+Such a map consists of the actual map-data, embedded in a program (written in LUA, just like the AIs)  
+that manages it (i.e. doing setup, generating passengers etc., and finally reporting the results).
+
 The best way to learn how to create maps is to take a look at the [[maps created by other users | UserCreatedMaps]].
 * [[Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] and how to make maps.
 
