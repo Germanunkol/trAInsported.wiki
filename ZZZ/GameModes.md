@@ -20,4 +20,5 @@ Modes
 
 See also
 ----
-[[Rules | GameRules]] of the game.
+* [[Rules | GameRules]] of the game.
+* [[Map-Documentation | https://github.com/Germanunkol/trAInsported/blob/master/MakingMaps.md]] 
