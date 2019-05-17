@@ -17,7 +17,7 @@ function printTable(table, lvl)
 		if type(v) == "table" then
 			printTable(v, lvl + 1)
 		else
-			str = ""
+			local str = ""
 			for i = 1,lvl do
 				str = str .. "\t"
 			end
