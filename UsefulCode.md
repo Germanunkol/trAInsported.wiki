@@ -55,7 +55,7 @@ Print the map
 This will print the map to the in-game console. This is very handy when trying to debug your code.
 ```lua
 function printMap(map)
-	str = {}
+	local str = {}
 	for j = 1, map.height do
 		str[j] = ""
 		for i = 1, map.width do
